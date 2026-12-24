@@ -1,2 +1,5 @@
-# costa-bruta-site
-COSTA BRUTA: privacy policy, terms and support
+# COSTA BRUTA
+
+Privacy policy, terms of use, health notice and support page of the mobile game COSTA BRUTA by GuineaWorks.
+
+https://watchtogetherkr-tech.github.io/costa-bruta-site/
